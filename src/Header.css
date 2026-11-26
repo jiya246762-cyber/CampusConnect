@@ -1,0 +1,44 @@
+header {
+  background-color: #1e3a8a;
+  color: white;
+  /* padding: 20px 40px; */
+}
+
+header svg{
+ font-size: 35px;
+ color:white;
+}
+
+header h1 {
+  font-size: 28px;
+  text-align: left;
+  margin: 0;
+  padding: 20px 40px; 
+}
+
+header p {
+   margin-right: 5px 0 15px; 
+  color: #dbeafe;
+  text-align: left;
+   padding: 2px 40px; 
+}
+
+nav {
+  /* display:inline-flex;
+   gap: 100px;  */
+display: flex;
+ justify-content: flex-end;
+ gap: 50px;
+ padding-bottom: 60px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  
+}
+
+nav a:hover {
+  color: #93c5fd;
+}
