@@ -38,11 +38,10 @@ const initialNotices = [
     title: "Hackathon Registration",
     date: "2026-11-22",
     category: "Events",
-    description: "Register for our upcoming college hackathon."
+    description: "Register for our upcoming college hackathon"
   }
 ];
-
-function App() {
+function App(){
   // Load notices from Local Storage
   const [notices, setNotices] = useState(() => {
     try {
@@ -52,6 +51,7 @@ function App() {
       return initialNotices;
     }
   });
+
 
   // Load read notice IDs
   const [readNotices, setReadNotices] = useState(() => {
